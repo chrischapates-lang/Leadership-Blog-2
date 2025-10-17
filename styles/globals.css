@@ -1,0 +1,24 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg: #fafafa; --fg: #111111; }
+.dark { --bg: #0b0b0c; --fg: #f1f1f1; }
+html, body, #__next { height: 100%; }
+body { background: var(--bg); color: var(--fg); }
+
+.prose pre { white-space: pre-wrap; }
+
+/* Prism basic theme */
+code[class*="language-"], pre[class*="language-"] {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.95rem;
+}
+pre[class*="language-"] {
+  padding: 1rem;
+  border-radius: 0.75rem;
+  background: #111;
+  color: #f5f5f5;
+  overflow: auto;
+}
